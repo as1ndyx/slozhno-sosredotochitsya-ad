@@ -2,7 +2,7 @@
 
 Третья проектная работа Яндекс Практикума: адаптивная страница о концентрации внимания.
 
-[Репозиторий проекта](https://github.com/as1ndyx/slozhno-sosredotochitsya-ad)
+https://github.com/as1ndyx/slozhno-sosredotochitsya-ad
 
 [Макет в Figma](https://www.figma.com/design/qhgelUhPHUbJVf3jgZsaD7/?node-id=0-1)
 
